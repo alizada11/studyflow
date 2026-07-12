@@ -18,6 +18,7 @@ module.exports = function (api) {
             '@constants': './src/constants',
             '@features': './src/features',
             '@hooks': './src/hooks',
+            '@lib': './src/lib',
             '@services': './src/services',
             '@store': './src/store',
             '@theme': './src/theme',
